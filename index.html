@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kaiva Studio crafts luxury handcrafted textured wall art for modern spaces. Quiet luxury, timeless minimalist designs, bespoke sizing. Made in India.">
+  <title>Kaiva Studio | Luxury Handcrafted Textured Wall Art</title>
+
+  <!-- Logo Favicon (Tab Bar) -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- Preload LCP Hero Image -->
+  <link rel="preload" href="assets/images/hero_living_room.png" as="image" fetchpriority="high">
+
+  <!-- Typography: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="index.css?v=7">
+</head>
+<body>
+
+  <!-- Premium Loader Screen -->
+  <div id="loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-content">
+      <img src="assets/images/logo.png" alt="Kaiva Studio Logo" class="loader-logo-img">
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"></div>
+      </div>
+      <span class="loader-percentage">0%</span>
+    </div>
+  </div>
+
+  <!-- Custom Cursor Glow -->
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true"></div>
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Shrinking Fixed Header -->
+  <header class="main-header" id="main-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo" aria-label="Kaiva Studio Home">
+        <img src="assets/images/logo.png" alt="Kaiva Studio Logo" class="brand-logo-img">
+      </a>
+      
+      <!-- Desktop Navigation -->
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#collection" class="nav-link">Collection</a></li>
+          <li><a href="#craftsmanship" class="nav-link">Craftsmanship</a></li>
+          <li><a href="#inspiration" class="nav-link">Inspiration</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-secondary btn-header magnetic-target">Request Custom</a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Menu" aria-expanded="false" id="menu-toggle">
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu-drawer" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu-close" aria-label="Close Menu" id="menu-close">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <nav class="nav-mobile" aria-label="Mobile Navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="#collection" class="mobile-nav-link">Collection</a></li>
+        <li><a href="#craftsmanship" class="mobile-nav-link">Craftsmanship</a></li>
+        <li><a href="#inspiration" class="mobile-nav-link">Inspiration</a></li>
+        <li><a href="#process" class="mobile-nav-link">Process</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+        <li><a href="#contact" class="mobile-nav-link mobile-nav-btn">Request Custom Artwork</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section" aria-label="Hero Section">
+      <div class="hero-bg-wrapper">
+        <img src="assets/images/hero_living_room.png" alt="Luxury sunlit living room featuring Kaiva Studio handcrafted textured wall art" class="hero-bg" fetchpriority="high">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <span class="hero-tag reveal-element">Quiet Luxury for Modern Spaces</span>
+        <h1 class="hero-headline reveal-element">Handcrafted Textured Art That Brings Quiet Luxury Home</h1>
+        <p class="hero-subheading reveal-element">Every piece is carefully handcrafted to create timeless interiors with warmth, texture, and elegant minimalism.</p>
+        <div class="hero-actions reveal-element">
+          <a href="#collection" class="btn btn-primary magnetic-target">Explore Collection</a>
+          <a href="#contact" class="btn btn-outline magnetic-target">Commission Artwork</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section id="collection" class="section collection-section" aria-label="Featured Collection">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Featured Works</span>
+          <h2 class="section-title">The Gallery</h2>
+          <p class="section-subtitle">Exquisite handcrafted wall art structured across our signature style categories.</p>
+        </div>
+
+        <!-- Luxury Masonry Grid -->
+        <div class="masonry-grid">
+          
+          <!-- Card 1 (Large - Minimal Texture) -->
+          <div class="masonry-item card-large reveal-element">
+            <div class="card-image-wrap">
+              <img src="assets/images/collection_minimal_texture.png" alt="Minimal plaster wave texture artwork" class="card-image" loading="lazy">
+              <div class="card-hover-overlay">
+                <span class="card-reveal-btn">View Art</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <span class="card-category">Minimal Texture</span>
+              <h3 class="card-title">Serene Waves</h3>
+            </div>
+          </div>
+
+          <!-- Card 2 (Medium - Earth Collection) -->
+          <div class="masonry-item card-medium reveal-element">
+            <div class="card-image-wrap">
+              <img src="assets/images/collection_earth_tones.png" alt="Terracotta clay structured plaster wall art" class="card-image" loading="lazy">
+              <div class="card-hover-overlay">
+                <span class="card-reveal-btn">View Art</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <span class="card-category">Earth Collection</span>
+              <h3 class="card-title">Tuscan Clay</h3>
+            </div>
+          </div>
+
+          <!-- Card 3 (Medium - Abstract Forms) -->
+          <div class="masonry-item card-medium reveal-element">
+            <div class="card-image-wrap">
+              <img src="assets/images/collection_abstract_forms.png" alt="Geometric arched white plaster wall art" class="card-image" loading="lazy">
+              <div class="card-hover-overlay">
+                <span class="card-reveal-btn">View Art</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <span class="card-category">Abstract Forms</span>
+              <h3 class="card-title">Carved Arches</h3>
+            </div>
+          </div>
+
+          <!-- Card 4 (Large - Neutral Series) -->
+          <div class="masonry-item card-large reveal-element">
+            <div class="card-image-wrap">
+              <img src="assets/images/collection_neutral_series.png" alt="Neutral multi-panel cream plaster wall art" class="card-image" loading="lazy">
+              <div class="card-hover-overlay">
+                <span class="card-reveal-btn">View Art</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <span class="card-category">Neutral Series</span>
+              <h3 class="card-title">Sands of Time (Triptych)</h3>
+            </div>
+          </div>
+
+          <!-- Card 5 (Full Width - Statement Pieces) -->
+          <div class="masonry-item card-full reveal-element">
+            <div class="card-image-wrap">
+              <img src="assets/images/collection_statement_piece.png" alt="Large scale charcoal and gold textured wall artwork" class="card-image" loading="lazy">
+              <div class="card-hover-overlay">
+                <span class="card-reveal-btn">View Art</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <span class="card-category">Statement Pieces</span>
+              <h3 class="card-title">Eclipse Shadow</h3>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship Section -->
+    <section id="craftsmanship" class="section craftsmanship-section" aria-label="Craftsmanship">
+      <div class="container">
+        <div class="split-layout">
+          
+          <!-- Left: Image of artist -->
+          <div class="split-left reveal-element">
+            <div class="craft-image-container">
+              <img src="assets/images/craftsmanship_hands.png" alt="Artist hand texturing a luxury canvas with plaster" class="craft-image" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Right: Narrative and stats -->
+          <div class="split-right reveal-element">
+            <span class="section-tag">Our Craft</span>
+            <h2 class="section-title">Every Texture Tells A Story</h2>
+            <p class="section-description">
+              At Kaiva Studio, wall art is not produced; it is born. Each piece begins with raw, high-grade organic plaster and linen canvases. Utilizing traditional palette knives, trowels, and hand-sculpting methods, our artists spend hours modeling waves, peaks, and troughs that capture light in modern homes.
+            </p>
+            <p class="section-description">
+              Every stroke is deliberate yet intuitive, ensuring that no two pieces in the world are ever identical. It is slow, intentional design for spaces that speak quiet luxury.
+            </p>
+
+            <!-- Animated Statistics Grid -->
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                <span class="stat-label">Handmade Process</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label-large">Made in</span>
+                <span class="stat-word">India</span>
+                <span class="stat-label">Locally Sourced</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label-large">Custom</span>
+                <span class="stat-word">Sizes</span>
+                <span class="stat-label">Tailored to Space</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label-large">Premium</span>
+                <span class="stat-word">Medium</span>
+                <span class="stat-label">Acid-free Linen</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Kaiva -->
+    <section class="section values-section" aria-label="Why Choose Kaiva Studio">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Value Proposition</span>
+          <h2 class="section-title">Designed for Quiet Luxury</h2>
+          <p class="section-subtitle">Sophisticated details that elevate Kaiva Studio art pieces into true collectors' items.</p>
+        </div>
+
+        <div class="values-grid">
+          
+          <!-- Card 1 -->
+          <div class="value-card reveal-element">
+            <div class="value-icon">
+              <!-- Feather icon: edit (handcrafted) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3 class="value-title">Handcrafted</h3>
+            <p class="value-desc">Meticulously sculpted by hand using premium, organic plaster to create layered tactile depths.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="value-card reveal-element">
+            <div class="value-icon">
+              <!-- Feather icon: maximize (custom made) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+            </div>
+            <h3 class="value-title">Custom Made</h3>
+            <p class="value-desc">Custom frames, sizes, and textures matched perfectly to the palette of your interior project.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="value-card reveal-element">
+            <div class="value-icon">
+              <!-- Feather icon: award (premium finish) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
+            <h3 class="value-title">Premium Finish</h3>
+            <p class="value-desc">Double-sealed UV protective coat prevents cracking, color fade, and aging over time.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="value-card reveal-element">
+            <div class="value-icon">
+              <!-- Feather icon: home (luxury interiors) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 class="value-title">Luxury Interiors</h3>
+            <p class="value-desc">Designed to complement modern high-end architectural styles, from Japandi to Wabi-Sabi.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="value-card reveal-element">
+            <div class="value-icon">
+              <!-- Feather icon: shield (long lasting) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="value-title">Long-lasting Materials</h3>
+            <p class="value-desc">Mounted on kiln-dried hardwood frames that stay perfectly stable, resistant to warping.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="value-card reveal-element">
+            <div class="value-icon">
+              <!-- Feather icon: globe (worldwide shipping) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="value-title">Worldwide Shipping</h3>
+            <p class="value-desc">Secure museum-grade wooden crating ensures your art arrives safely anywhere in the world.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interior Inspiration (Full-width Parallax Slideshow) -->
+    <section id="inspiration" class="inspiration-section" aria-label="Interior Inspiration">
+      <div class="inspiration-slider" id="inspiration-slider">
+        
+        <!-- Slide 1 -->
+        <div class="inspiration-slide active">
+          <img src="assets/images/interior_inspiration_wabi.png" alt="Wabi-Sabi minimalist dining room styling featuring Kaiva art" class="slide-img">
+          <div class="slide-overlay"></div>
+          <div class="slide-caption">
+            <span class="slide-tag">Wabi-Sabi Dining</span>
+            <h3 class="slide-title">Living with Imperfect Beauty</h3>
+            <p class="slide-desc">Organic raw plaster textures complement weathered wood finishes and handcrafted ceramics.</p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="inspiration-slide">
+          <img src="assets/images/interior_inspiration_scandi.png" alt="Scandinavian modern bedroom styling featuring Kaiva art" class="slide-img" loading="lazy">
+          <div class="slide-overlay"></div>
+          <div class="slide-caption">
+            <span class="slide-tag">Scandinavian Bedding</span>
+            <h3 class="slide-title">Serenity in Texture</h3>
+            <p class="slide-desc">Clean lines and soft linen layers paired with our white wave relief frames.</p>
+          </div>
+        </div>
+
+        <!-- Slide Controls -->
+        <div class="slider-controls">
+          <button class="slide-control-btn prev-btn" aria-label="Previous Slide" id="prev-slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          </button>
+          <div class="slide-dots" id="slide-dots">
+            <button class="slide-dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="slide-dot" data-index="1" aria-label="Slide 2"></button>
+          </div>
+          <button class="slide-control-btn next-btn" aria-label="Next Slide" id="next-slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section process-section" aria-label="Creation Process">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Commission Flow</span>
+          <h2 class="section-title">The Path to Bespoke Art</h2>
+          <p class="section-subtitle">How we collaborate to build unique textured pieces tailored for your home.</p>
+        </div>
+
+        <!-- Horizontal Timeline -->
+        <div class="timeline-container">
+          <div class="timeline-line">
+            <div class="timeline-line-progress" id="timeline-progress"></div>
+          </div>
+          
+          <div class="timeline-steps">
+            <!-- Step 1 -->
+            <div class="timeline-step reveal-element">
+              <div class="step-badge">1</div>
+              <h3 class="step-title">Consultation</h3>
+              <p class="step-desc">Share your space, dimension requirements, and desired color tone.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="timeline-step reveal-element">
+              <div class="step-badge">2</div>
+              <h3 class="step-title">Design Discussion</h3>
+              <p class="step-desc">Our lead artist shares digital mockups and color swatch ideas for approval.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="timeline-step reveal-element">
+              <div class="step-badge">3</div>
+              <h3 class="step-title">Handcrafted Creation</h3>
+              <p class="step-desc">Each layer is carefully sculpted and cured under temperature control.</p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="timeline-step reveal-element">
+              <div class="step-badge">4</div>
+              <h3 class="step-title">Safe Delivery</h3>
+              <p class="step-desc">Bespoke wooden crate packing and premium insured global dispatch.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonial-section" aria-label="Testimonials">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Client Voices</span>
+          <h2 class="section-title">In High-End Homes</h2>
+        </div>
+
+        <div class="testimonial-slider">
+          
+          <!-- Card 1 -->
+          <div class="testimonial-card reveal-element">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "The custom textured canvas from Kaiva Studio completely transformed our living room. Under evening lighting, the plaster shadows created an incredibly soothing and rich ambiance. Truly museum-grade craftsmanship."
+            </blockquote>
+            <cite class="testimonial-author">
+              <span class="author-name">Aarav Malhotra</span>
+              <span class="author-title">Interior Designer, Mumbai</span>
+            </cite>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="testimonial-card reveal-element">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "Working with Kaiva on a bespoke commission was seamless. They color-matched the sand textures to our linen drapes. It is the first thing guests notice when they step into our apartment."
+            </blockquote>
+            <cite class="testimonial-author">
+              <span class="author-name">Helena Berg</span>
+              <span class="author-title">Collector, Copenhagen</span>
+            </cite>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section" aria-label="About Kaiva Studio">
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="about-content reveal-element">
+            <span class="section-tag">Our Philosophy</span>
+            <h2 class="about-title">Slow Art, Quiet Spaces</h2>
+            <div class="about-text">
+              <p>
+                Kaiva Studio was born from a desire to bring stillness to contemporary homes. In a world dominated by mass production and digital displays, we champion the tactile, the imperfect, and the slow. 
+              </p>
+              <p>
+                Operating out of our studio in India, we design structural textured art that bridges ancient plaster craftsmanship with Scandinavian and Wabi-Sabi interior design. Each piece is crafted by local artisans using sustainable mineral binders and organic cotton linen canvases.
+              </p>
+              <p>
+                We believe walls shouldn't just be colored—they should carry depth, breathe warmth, and tell a story of human hands.
+              </p>
+            </div>
+            
+            <div class="about-signature-wrap">
+              <span class="made-in-india-badge">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Handcrafted in India
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Accordion) -->
+    <section id="faq" class="section faq-section" aria-label="Frequently Asked Questions">
+      <div class="container max-width-md">
+        <div class="section-header text-center">
+          <span class="section-tag">Inquiries</span>
+          <h2 class="section-title">Common Questions</h2>
+        </div>
+
+        <div class="faq-accordion">
+          
+          <!-- FAQ 1 -->
+          <div class="faq-item reveal-element">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-1">
+              <span>Can I order custom artwork?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div id="faq-content-1" class="faq-content" aria-hidden="true">
+              <p>Yes. Over 70% of our creations are commissioned. We collaborate with homeowners and interior designers to build art pieces tailored in dimensions, plaster texture styling, and wood frame shades to match your design palette.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item reveal-element">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-2">
+              <span>How long does production take?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div id="faq-content-2" class="faq-content" aria-hidden="true">
+              <p>Since plaster modeling requires layering and slow atmospheric curing to prevent structural cracks, standard pieces require 3 to 4 weeks. Commissioned textures can take up to 5 weeks to ensure museum-grade stability.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item reveal-element">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-3">
+              <span>Do you ship internationally?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div id="faq-content-3" class="faq-content" aria-hidden="true">
+              <p>We ship globally. All international orders are packed in heavy-duty custom wooden crates wrapped in shock-absorbing foam. Fully insured express cargo partners manage our global air delivery.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item reveal-element">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-4">
+              <span>Can I choose custom colors?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div id="faq-content-4" class="faq-content" aria-hidden="true">
+              <p>Yes. While we stick to warm minimalist earth-tones (whites, cream, sand, stone gray, warm charcoal, terracotta), we can adjust saturation or create mixed custom swatches during our design discussion stage.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="section contact-section" aria-label="Inquire Custom Artwork">
+      <div class="container max-width-md">
+        <div class="section-header text-center">
+          <span class="section-tag">Commission Requests</span>
+          <h2 class="section-title">Begin Your Commission</h2>
+          <p class="section-subtitle">Drop us a brief note about your space. We'll reply with options within 24 hours.</p>
+        </div>
+
+        <form id="contact-form" class="premium-form reveal-element" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" name="name" placeholder="E.g., Julianne Moore" required>
+              <span class="form-error-msg" id="name-error">Please enter your name</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-phone">Phone Number</label>
+              <input type="tel" id="form-phone" name="phone" placeholder="E.g., +91 98765 43210" required>
+              <span class="form-error-msg" id="phone-error">Please enter your phone number</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="form-email">Email Address</label>
+            <input type="email" id="form-email" name="email" placeholder="E.g., julianne@interior.com" required>
+            <span class="form-error-msg" id="email-error">Please enter a valid email address</span>
+          </div>
+
+          <div class="form-group">
+            <label for="form-details">Project Details & Canvas Dimensions</label>
+            <textarea id="form-details" name="details" rows="5" placeholder="Tell us about your room, preferred color tone, wall size (e.g. 100x120cm) or frame requirements..." required></textarea>
+            <span class="form-error-msg" id="details-error">Please provide details about your custom artwork</span>
+          </div>
+
+          <!-- Form Feedback Toast -->
+          <div id="form-status-msg" class="form-status-msg" aria-live="polite"></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-submit magnetic-target">Request Custom Artwork</button>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline btn-instagram magnetic-target">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              DM on Instagram
+            </a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom CTA for Mobile -->
+  <div class="sticky-mobile-cta" aria-label="Mobile Custom CTA">
+    <a href="#contact" class="btn btn-primary w-full">Request a Custom Artwork</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-info">
+          <img src="assets/images/logo.png" alt="Kaiva Studio Logo" class="footer-logo-img">
+          <p class="footer-tagline">Quiet luxury and tactile depths for modern architectural spaces.</p>
+        </div>
+        
+        <div class="footer-links-wrap">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul>
+              <li><a href="#collection">Collection</a></li>
+              <li><a href="#craftsmanship">Craftsmanship</a></li>
+              <li><a href="#inspiration">Inspiration</a></li>
+              <li><a href="#process">Bespoke Process</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Contact</h4>
+            <ul>
+              <li><a href="mailto:studio@kaiva.art">studio@kaiva.art</a></li>
+              <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://pinterest.com" target="_blank" rel="noopener">Pinterest</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/></svg>
+          Made in India. Shipped Internationally.
+        </span>
+        <p class="footer-copyright">&copy; 2026 Kaiva Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript -->
+  <script src="index.js?v=7" defer></script>
+</body>
+</html>
